@@ -91,6 +91,8 @@ You can see the details of HeartLive application here.
 # Important Links
 
 * [UML Diagram](https://github.com/samin078/HeartLive_Demo/assets/127874607/d8deb9e0-abdb-4005-af1a-0d26d97fe319)
+* [Mockup Design](https://github.com/samin078/HeartLive_Demo/assets/127874607/23ac3117-b6d9-4de8-af39-757ea2537236)
+
 
 # Project Video
 * [App Video](https://drive.google.com/drive/u/1/folders/1mQWVUWCouUH-1oPpoKbR8yxh4o4AnPHc)
