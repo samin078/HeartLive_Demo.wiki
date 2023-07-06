@@ -38,6 +38,56 @@ You can see the details of HeartLive application here.
 </tr>
 </table>
 
+# Work Distribution
+<table>
+<tr>
+<td>Dhritisha Ghosh</td>
+<td>Samin Saiara</td>
+</tr>
+<tr>
+<td>
+1. MainActivity, Recyclerview
+
+</td>
+<td>
+1. Splashscreen, Login, Register
+</td>
+</tr>
+<tr>
+<td>
+2. Data Insert, Retrieve
+</td>
+<td>
+2. Data Delete, Update
+</td>
+</tr>
+<tr>
+<td>
+3. Unit testing,Javadoc
+</td>
+<td>
+3. UI testing
+</td>
+</tr>
+<tr>
+<td>
+4. Mockup Design
+</td>
+<td>
+4. UML Design
+</td>
+</tr>
+<tr>
+<td>
+5. Readme
+</td>
+<td>
+5. Wiki
+</td>
+</tr>
+
+</table>
+
 # Important Links
 
 [UML Diagram](https://github.com/samin078/HeartLive_Demo/assets/127874607/d8deb9e0-abdb-4005-af1a-0d26d97fe319)
