@@ -90,12 +90,12 @@ You can see the details of HeartLive application here.
 
 # Important Links
 
-[UML Diagram](https://github.com/samin078/HeartLive_Demo/assets/127874607/d8deb9e0-abdb-4005-af1a-0d26d97fe319)
+* [UML Diagram](https://github.com/samin078/HeartLive_Demo/assets/127874607/d8deb9e0-abdb-4005-af1a-0d26d97fe319)
 
 # Project Video
-[App Video](https://drive.google.com/drive/u/1/folders/1mQWVUWCouUH-1oPpoKbR8yxh4o4AnPHc)
+* [App Video](https://drive.google.com/drive/u/1/folders/1mQWVUWCouUH-1oPpoKbR8yxh4o4AnPHc)
 
 # Testing Video
-[Testing Video](https://drive.google.com/drive/u/1/folders/1g8CA0dlHRcJB06qvBcJUkGk0iMZdByij)
+* [Testing Video](https://drive.google.com/drive/u/1/folders/1g8CA0dlHRcJB06qvBcJUkGk0iMZdByij)
 
 
